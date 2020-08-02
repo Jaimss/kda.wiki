@@ -1,2 +1,5 @@
 - [**Home**](https://github.com/Jaimss/jdautils/wiki)
 - [**Including jdautils**](https://github.com/Jaimss/jdautils/wiki/Using-JDAUtils)
+- **Examples**
+  - [**Kotlin**](https://github.com/Jaimss/jdautils/wiki/Examples-(Kotlin))
+  - [**Java**](https://github.com/Jaimss/jdautils/wiki/Examples-(Java))
