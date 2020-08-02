@@ -1,1 +1,2 @@
 - [**Home**](https://github.com/Jaimss/jdautils/wiki)
+- [**Including jdautils**](https://github.com/Jaimss/jdautils/wiki/Using-JDAUtils)
