@@ -16,4 +16,4 @@ There is also a way to check if a user/member has a specific role.
 You can see the docs for checking a [user here](https://jaimss.github.io/jdautils/dev.jaims.jdautils/net.dv8tion.jda.api.entities.-user/has-role.html). These can return null if the user isn't in the guild you specify. For this reason, there is also a way to check a [member](https://jaimss.github.io/jdautils/dev.jaims.jdautils/net.dv8tion.jda.api.entities.-member/has-role.html) for a role. This will never return null, and will let you know if they have a certain role.
 
 ##### Others
-There are all sorts of cool things like this. You can read over the full [docs](https://jaimss.github.io/jdautils/index.html) for details.
+There are all sorts of cool things like this. You can read over the full [docs](https://docs.jaims.dev/jdautils/docs/jdautils/index.html) for details.
