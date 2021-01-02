@@ -1,5 +1,5 @@
 - [**Home**](https://github.com/Jaimss/jdautils/wiki)
-- [**Including jdautils**](https://github.com/Jaimss/jdautils/wiki/Using-kda)
+- [**Including kda**](https://github.com/Jaimss/jdautils/wiki/Using-kda)
 - **Examples**
   - [**Kotlin**](https://github.com/Jaimss/jdautils/wiki/Examples-(Kotlin))
   - [**Java**](https://github.com/Jaimss/jdautils/wiki/Examples-(Java))
