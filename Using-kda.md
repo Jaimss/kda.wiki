@@ -1,4 +1,4 @@
-## Using jdautils [![Stable Release](https://img.shields.io/github/v/release/jaimss/jdautils?color=brightgreen&label=stable)](https://github.com/Jaimss/jdautils/releases) [![Latest Release](https://img.shields.io/github/v/release/jaimss/jdautils?color=ffaa00&include_prereleases&label=latest)](https://github.com/Jaimss/jdautils/releases)
+## Using kda [![Stable Release](https://img.shields.io/github/v/release/jaimss/jdautils?color=brightgreen&label=stable)](https://github.com/Jaimss/jdautils/releases) [![Latest Release](https://img.shields.io/github/v/release/jaimss/jdautils?color=ffaa00&include_prereleases&label=latest)](https://github.com/Jaimss/jdautils/releases)
 You can include jdautils in your project using either maven or gradle. Remember to replace `VERSION` below with the latest stable version from above!
 
 ### Gradle
@@ -17,7 +17,7 @@ repositories {
 ###### Finally, add the dependency.
 ```gradle
 dependencies {
-    implementation 'dev.jaims.jdautils:common:VERSION'
+    implementation 'dev.jaims:kda:VERSION'
 }
 ```
 ### Maven
@@ -38,8 +38,8 @@ dependencies {
 ###### Finally, add the dependency:
 ```xml
 <dependency>
-    <groupId>dev.jaims.jdautils</groupId>
-    <artifactId>common</artifactId>
+    <groupId>dev.jaims</groupId>
+    <artifactId>kda</artifactId>
     <version>VERSION</version>
 </dependency>
 ```
